@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables (CRITICAL)
+.env
+
+# Promptfoo
+.promptfoo/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

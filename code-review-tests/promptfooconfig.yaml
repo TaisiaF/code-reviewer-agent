@@ -1,0 +1,23 @@
+providers:
+  - id: exec:python ../code_reviewer_agent.py
+    config:
+      delay: 2000
+
+prompts:
+  - "def add(a, b)\n    return a + b"
+
+tests:
+  - description: "Python syntax error detection"
+    assert:
+      - type: contains
+        value: "bug"
+
+  - description: "Security issue detection"
+    assert:
+      - type: contains
+        value: "security"
+
+  - description: "Performance awareness"
+    assert:
+      - type: contains
+        value: "performance"
