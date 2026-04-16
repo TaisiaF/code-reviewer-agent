@@ -1,27 +1,34 @@
-# Code Review Agent (Gemini + Promptfoo)
+# Code Reviewer Agent 🤖
 
-## Overview
-
-This project is an AI-powered **Code Review Assistant** built with Google's Gemini API and evaluated using Promptfoo.
-
-It analyzes Python and JavaScript code and provides:
-- Bug detection
-- Security issue identification
-- Performance improvement suggestions
-- Concrete code fixes
+A lightweight AI-powered code review tool that analyzes source code for bugs, security issues, and performance problems using Google's Gemini models.
 
 ---
 
-## Features
+## 🚀 Features
 
-- Uses Gemini API for reasoning
-- Supports Python and JavaScript code review
-- Structured prompt-based analysis
-- Automated evaluation using Promptfoo
-- Environment-based API key management
-- Retry and error-handling for API limits
-- Token usage tracking (basic)
+- 🔍 Detects bugs in code
+- 🔐 Identifies security vulnerabilities
+- ⚡ Highlights performance issues
+- 💡 Provides actionable fixes with examples
+- 📁 Supports file-based code review
+- 🧪 Built-in test mode for quick validation
+- 🔁 Automatic retry handling for API rate limits and server errors
 
 ---
 
-## Project Structure
+## 🧠 Powered by
+
+This tool uses the Google Gemini API:
+
+- Model: `gemini-flash-lite-latest` (recommended for stability)
+- API Provider: Google AI
+
+---
+
+## 📦 Installation
+
+### 1. Clone or download the project
+
+```bash
+git clone <your-repo-url>
+cd code-reviewer
